@@ -1,0 +1,23 @@
+# QYCC 开发依赖
+
+# 测试框架（三层测试体系）
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+pytest-timeout>=2.1.0
+
+# 代码质量
+ruff>=0.3.0
+black>=24.0.0
+mypy>=1.8.0
+
+# 核心分析依赖
+pandas>=1.5.0
+numpy>=1.23.0
+akshare>=1.10.0
+matplotlib>=3.6.0
+scipy>=1.10.0
+
+# 可选依赖
+plotly>=5.14.0
+openpyxl>=3.0.0
